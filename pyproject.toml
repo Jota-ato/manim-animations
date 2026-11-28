@@ -1,0 +1,19 @@
+[project]
+name = "manim-animations"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Jota-ato", email = "julioc-01@outlook.com" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "manim>=0.22.1",
+]
+
+[project.scripts]
+manim-animations = "manim_animations:main"
+
+[build-system]
+requires = ["uv_build>=0.13.10,<0.14.0"]
+build-backend = "uv_build"
